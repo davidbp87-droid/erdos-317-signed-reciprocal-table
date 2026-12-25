@@ -26,8 +26,9 @@ $B(n)=L_nM(n)\in\mathbb Z$. Exact values (witnesses $\delta$ in
 So $M(34)=4114/144403552893600=2057/72201776446800\approx2.849\times10^{-11}$
 and $M(31)2^{31}\approx0.061$, the smallest ratio $M(n)2^n$ in the
 table. $B(n)=1$ exactly for $n\le4$ in this range, consistent with the
-known prime obstruction ($B(n)\ge2$ for $5\le n\le200000$, July 2026
-report) and $B(n)>1$ throughout $5\le n\le34$ answers question (2)
+known obstruction (a Zenodo record of 9 December 2026 already
+excludes $B(n)=1$ for $5\le n\le10^8$) and $B(n)>1$ throughout
+$5\le n\le34$ answers question (2)
 affirmatively in this finite range only.
 
 ## Reproduce
@@ -42,10 +43,13 @@ checks brute force ($n\le13$), a separate Python MITM ($n\le24$),
 every witness in exact rational arithmetic, and a negative control.
 
 ## Novelty search (2026-12-24, search-limited)
-OEIS: no sequence for $M(n)$/$B(n)$ found. Zenodo/DataCite and
-erdosproblemaday Dec 2026: bound improvements and $B(n)=1$
-obstructions (to $2\times10^5$–$10^8$), no exact $M(n)$ table found.
-Not a proof of priority.
+OEIS: no sequence for $M(n)$/$B(n)$ found. **Correction (25 Dec 2026,
+reviewer):** a Zenodo record of 9 December 2026 already excludes
+$B(n)=1$ for $5\le n\le10^8$, so the $B(n)>1$ part of this table is
+not new; only the exact values $B(n)$, $n\le34$, are presented as
+data. Zenodo/DataCite and erdosproblemaday Dec 2026 otherwise showed
+bound improvements and $B(n)=1$ obstructions, no exact $M(n)$ table
+found. Not a proof of priority.
 
 AI disclosure: produced with Muse Spark 1.3 under David Balsa's
 authorisation; David did not personally check the mathematics.
